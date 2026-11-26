@@ -1,0 +1,52 @@
+{
+  "name": "nexfield-color-contrast",
+  "displayName": "Color Contrast Checker (WCAG) by Nexfield",
+  "description": "Hover any hex, rgb() or hsl() colour to see its WCAG 2.2 contrast ratio and AA/AAA results. Compare two colours from the command palette.",
+  "version": "0.1.0",
+  "publisher": "nexfield",
+  "author": { "name": "Nexfield Academy", "url": "https://nexfield.academy/" },
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "homepage": "https://nexfield.academy/",
+  "repository": { "type": "git", "url": "https://github.com/stepan-wemake/nexfield-vscode.git" },
+  "bugs": { "url": "https://github.com/stepan-wemake/nexfield-vscode/issues" },
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Other", "Linters", "Visualization"],
+  "keywords": ["contrast", "wcag", "accessibility", "a11y", "color", "css", "design", "figma", "ui"],
+  "galleryBanner": { "color": "#0040ff", "theme": "dark" },
+  "activationEvents": ["onStartupFinished"],
+  "main": "./out/src/extension.js",
+  "contributes": {
+    "commands": [
+      { "command": "nexfieldContrast.check", "title": "Check Color Contrast", "category": "Nexfield" }
+    ],
+    "configuration": {
+      "title": "Nexfield Color Contrast",
+      "properties": {
+        "nexfieldContrast.hover.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show WCAG contrast when hovering a colour literal."
+        },
+        "nexfieldContrast.backgrounds": {
+          "type": "array",
+          "items": { "type": "string" },
+          "default": ["#ffffff", "#000000"],
+          "description": "Backgrounds every hovered colour is compared against (hex, rgb() or hsl())."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "tsc -p . && node --test out/test/*.test.js",
+    "package": "npm test && vsce package",
+    "vscode:prepublish": "tsc -p ."
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "1.85.0",
+    "@vscode/vsce": "^3.2.0",
+    "typescript": "^5.6.0"
+  }
+}
