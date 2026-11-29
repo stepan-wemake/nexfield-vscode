@@ -1,4 +1,4 @@
-# nexfield/contrast — WCAG colour contrast checker CLI
+# nexfield-contrast — WCAG colour contrast checker CLI
 
 Check the contrast of two colours against **WCAG 2.2** from the command line, in CI or in a design-token pipeline. Made by [Nexfield Academy](https://nexfield.academy/), an online school of UX/UI, graphic and web design.
 
@@ -6,6 +6,15 @@ Check the contrast of two colours against **WCAG 2.2** from the command line, in
 docker run --rm nexfield/contrast "#767676" "#ffffff"
 # 4.54:1  AA text ✓  AA large ✓  AAA text ✗  AAA large ✓  UI ✓
 ```
+
+## Install
+
+```bash
+npm install -g nexfield-contrast   # then: contrast "#767676" white
+npx nexfield-contrast "#767676" white
+```
+
+Or with Docker: `docker run --rm nexfield/contrast "#767676" white`.
 
 ## Usage
 

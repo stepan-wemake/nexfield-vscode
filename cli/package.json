@@ -1,0 +1,15 @@
+{
+  "name": "nexfield-contrast",
+  "version": "0.1.0",
+  "description": "WCAG 2.2 colour contrast checker for the command line: ratio, AA/AAA, JSON output and CI exit codes. By Nexfield Academy.",
+  "type": "module",
+  "bin": { "contrast": "cli.mjs" },
+  "files": ["cli.mjs", "contrast.mjs", "README.md"],
+  "keywords": ["wcag", "contrast", "accessibility", "a11y", "color", "cli", "design"],
+  "author": "Nexfield Academy (https://nexfield.academy/)",
+  "homepage": "https://nexfield.academy/resources/services/contrast-checker/",
+  "repository": { "type": "git", "url": "git+https://github.com/stepan-wemake/nexfield-vscode.git", "directory": "cli" },
+  "bugs": { "url": "https://github.com/stepan-wemake/nexfield-vscode/issues" },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
