@@ -14,6 +14,17 @@ Made by [Nexfield Academy](https://nexfield.academy/), an online school of UX/UI
 
 Need a visual check with a colour picker? Use the free [online contrast checker](https://nexfield.academy/resources/services/contrast-checker/) on the Nexfield website.
 
+## Command line and CI
+
+The same check runs outside the editor as a Docker image, [nexfield/contrast on Docker Hub](https://hub.docker.com/r/nexfield/contrast). It exits with `1` when a pair fails AA for normal text, so it can guard a CI pipeline or a design-token build:
+
+```bash
+docker run --rm nexfield/contrast "#767676" "#ffffff"
+# 4.54:1  AA text ✓  AA large ✓  AAA text ✗  AAA large ✓  UI ✓
+```
+
+Source and options: [`cli/`](cli/README.md).
+
 ## Settings
 
 | Setting | Default | What it does |
