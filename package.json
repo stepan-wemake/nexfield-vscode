@@ -2,7 +2,7 @@
   "name": "nexfield-color-contrast",
   "displayName": "Color Contrast Checker (WCAG) by Nexfield",
   "description": "Hover any hex, rgb() or hsl() colour to see its WCAG 2.2 contrast ratio and AA/AAA results. Compare two colours from the command palette.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "nexfield",
   "author": { "name": "Nexfield Academy", "url": "https://nexfield.academy/" },
   "license": "MIT",
